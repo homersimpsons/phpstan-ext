@@ -1,0 +1,9 @@
+includes:
+  - vendor/phpstan-ext/ext/phpstan-ext.neon
+
+parameters:
+    level: max
+    treatPhpDocTypesAsCertain: false
+    paths:
+      - src
+      - vendor/phpstan-ext/ext/src

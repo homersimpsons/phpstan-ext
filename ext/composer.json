@@ -1,0 +1,14 @@
+{
+    "name": "phpstan-ext/ext",
+    "require-dev": {
+        "phpstan/phpstan": "^2.2"
+    },
+    "autoload": {
+        "psr-4": {
+            "PhpstanExt\\Ext\\": "src/"
+        }
+    },
+    "require": {
+        "php": "^8.2"
+    }
+}
